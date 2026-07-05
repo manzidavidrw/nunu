@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#app {
+  height: 100%;
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  background: radial-gradient(circle at 20% 20%, #ffe3ee 0%, #ffd0e2 35%, #ffb8d2 100%);
+  overflow-x: hidden;
+}
+
+.card {
+  box-shadow: 0 30px 60px -20px rgba(199, 21, 90, 0.35), 0 0 0 1px rgba(255, 255, 255, 0.6) inset;
+}
+
+.no-btn {
+  transition: top 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), left 0.28s cubic-bezier(0.34, 1.56, 0.64, 1),
+    transform 0.15s ease;
+}
+
+.day-btn:disabled {
+  opacity: 0.25;
+  cursor: not-allowed;
+}
+
+.glow-ring {
+  box-shadow: 0 0 0 3px rgba(255, 77, 141, 0.35);
+}
+
+::selection {
+  background: #ff7fac;
+  color: white;
+}
