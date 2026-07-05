@@ -92,7 +92,7 @@ function handleTouch(event) {
       class="card bg-white/90 backdrop-blur rounded-[2rem] px-8 py-12 sm:px-14 sm:py-16 text-center relative overflow-hidden">
       <div class="text-5xl mb-4 animate-pulseHeart">💌</div>
       <h1 class="font-display text-3xl sm:text-4xl text-rose-dark leading-tight mb-3">
-        Dear My Crush Nusaiba, would you go on a date with me?
+        Dear My Crushiee Nusaiba, would you go on a date with me?
       </h1>
       <p class="text-plum/80 mb-10 text-sm sm:text-base">
         Just one tap away from finding out&hellip;
